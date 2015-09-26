@@ -8,5 +8,6 @@ Current limitations that will eventually be lifted:
 * To register a new Club worker (listener or leader), you should register them, skip sending the invite, make them a leader or listener for the club, then go back through registration again, hit submit, then send the invite.  If you send the invite early, its ok, just the email won't be as nice as it could be.
 * Notes can only be written on a section when signing the section, not when a clubber may be having trouble, and it isn't signed, which would be more useful.
 * Promoting clubbers to a new club is not well supported yet.
-
+* The navigation sometimes relies on the browser's 'back' button.
+* The 'Sign' button shows up in cases where the user can't sign the section.
  

@@ -10,4 +10,5 @@ Current limitations that will eventually be lifted:
 * Promoting clubbers to a new club is not well supported yet.
 * The navigation sometimes relies on the browser's 'back' button.
 * The 'Sign' button shows up in cases where the user can't sign the section.
+* There is not yet a 'fast forward' feature for existing clubbers to get their sections and awards up to date properly.
  

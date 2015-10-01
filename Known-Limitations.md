@@ -10,5 +10,5 @@ Current limitations that will eventually be lifted:
 * Promoting clubbers to a new club is not well supported yet.
 * The navigation sometimes relies on the browser's 'back' button.
 * The 'Sign' button shows up in cases where the user can't sign the section.
-* There is not yet a 'fast forward' feature for existing clubbers to get their sections and awards up to date properly.
+* To get a clubber's records up to date with where they are, go to their records, and click 'Catch-up', select the listener and an appropriate date, and it will sign all the sections for that award.  It will not go into the past before that award and sign those sections.  The quickest way to catch up a clubber across multiple years is to 'Catch-up' the book award for each completed book, then Catch-up the discoveries for each completed discovery.
  
